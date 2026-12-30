@@ -1,0 +1,57 @@
+import SphericalWedgesAllD
+
+namespace SphericalWedgesAllD
+#print axioms sq_nonneg
+#print axioms mul_nonneg
+#print axioms le_of_sq_le_sq
+#print axioms le_of_cube_le_cube
+#print axioms lt_of_cube_lt_cube
+#print axioms ratFloor_le
+#print axioms lt_ratFloor_add_one
+#print axioms ratFloor_nonneg
+#print axioms dirichlet_base_bound
+#print axioms shifted_pow_pair
+#print axioms bottom_cell_pow_le
+#print axioms midpoint_cell_pow_le
+#print axioms sum_shifted_pow_le
+#print axioms dirichlet_angular_bound_all_d
+#print axioms dirichlet_midpoint_sum_le
+#print axioms neumann_base_bound
+#print axioms P_prod_diff
+#print axioms sum_P_prod_ge
+#print axioms neumann_product_bound_all_d
+#print axioms C_p_vals
+#print axioms P_prod_sharp_d3
+#print axioms P_prod_sharp_d4
+#print axioms P_prod_sharp_d5
+#print axioms P_prod_sharp_d6
+#print axioms neumann_sharp_y_bound_d4
+#print axioms neumann_sharp_y_bound_d5
+#print axioms neumann_sharp_y_bound_d6
+#print axioms radial_trial_quotient_identity_all_d
+#print axioms mono_poly_d4_pos
+#print axioms mono_poly_d5_pos
+#print axioms mono_poly_d6_pos
+#print axioms small_z_L_ub_d4
+#print axioms small_z_L_ub_d5
+#print axioms small_z_L_ub_d6
+#print axioms neumann_small_z_bound_d4
+#print axioms neumann_small_z_bound_d5
+#print axioms neumann_small_z_bound_d6
+#print axioms neumann_trapezoid_sum_ge_all_d
+#print axioms neumann_sum_deficit_ub
+#print axioms c_cube_rational_bound
+#print axioms xq_ratio_lb_ge16
+#print axioms neumann_large_z_surplus_d4
+#print axioms neumann_large_z_surplus_d5
+#print axioms neumann_large_z_surplus_d6
+#print axioms layer_cake_sum
+#print axioms robin_strict_comparison
+#print axioms dirichlet_all_d_master
+#print axioms neumann_small_z_master_d4
+#print axioms neumann_small_z_master_d5
+#print axioms neumann_small_z_master_d6
+#print axioms neumann_large_z_master_d4
+#print axioms neumann_large_z_master_d5
+#print axioms neumann_large_z_master_d6
+end SphericalWedgesAllD

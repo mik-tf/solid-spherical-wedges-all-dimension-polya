@@ -1,0 +1,9 @@
+=== 4. Paired Sabotage Controls (MT-424) ===
+  [PASS] Positive control (unsabotaged all-d verifier): accepted
+  [PASS] Sabotage mutant S1 (wrong quarter-step j+1/4 vs j+3/4 baseline at z=10, d=4): rejected as expected
+  [PASS] Sabotage mutant S2 (wrong constant C_4 = 2 vs 5/2 baseline at y=11.49, d=5): rejected as expected
+  [PASS] Sabotage mutant S3 (loose pi_lb=2.6 breaks d=5 [7,16] z=7 baseline >1.18342): rejected as expected
+  [PASS] Sabotage mutant S4 (L_ub=3.6 < L(7) in d=6, paired against 3.7 baseline): rejected as expected
+  [PASS] Sabotage mutant S5 (d=7 rational surrogate Phi_7(16)<0 vs d=6 surrogate>0): rejected as expected
+  [PASS] Sabotage mutant S6 (periodic B^4 doubled k>=1 count=5 at z=2.4; misses k=1/2 slit mode at z=2.0, 1 < 2): rejected as expected
+ALL 6 SABOTAGE CHECKS PASSED

@@ -1,0 +1,26 @@
+=== Zero-libm Strict C99 Exact Integer/Rational Certifier ===
+  [PASS] d=3 [7, 16] exact 90-interval check: min_i=159 (z=15.9..16.0), certified_ratio >= 1.12252 (req > 1.12252), digest=0x000000000000000000000000000000000000000005f14d0a1e5d416d9be96b00
+  [PASS] d=4 [7, 16] exact 90-interval check: min_i=159 (z=15.9..16.0), certified_ratio >= 1.17859 (req > 1.17859), digest=0x0000000000000000000000000000000000000b6cb92d9595064a81cff59a8000
+  [PASS] d=5 [7, 16] exact 90-interval check: min_i=70 (z=7.0..7.1), certified_ratio >= 1.18342 (req > 1.18342), digest=0x0000000000000000000000000000019194a329b68596169e1330057f75142400
+  [PASS] d=6 [7, 16] exact 90-interval check: min_i=70 (z=7.0..7.1), certified_ratio >= 1.03426 (req > 1.03426), digest=0x0000000000000000000000000b9a8719ca6f7ce806559c10d9fa6fb11dfe0000
+  [PASS] d=4 z<=7 endpoint: L_ub=41/10, P^2*Ld^2*Iden^2=0x0000000000000000000000000000000000000000000000000017acc54fe64000 > target
+  [PASS] d=5 z<=7 endpoint: L_ub=39/10, P^2*Ld^2*Iden^2=0x0000000000000000000000000000000000000000000000109c271b0666854264 > target
+  [PASS] d=6 z<=7 endpoint: L_ub=37/10, P^2*Ld^2*Iden^2=0x00000000000000000000000000000000000000000000cc233064a2e03b5e4000 > target
+  [PASS] d=4 z>=16 surplus threshold: 3*(545/634)^3 > 1 + 3/32
+  [PASS] d=5 z>=16 surplus threshold: 3*(545/634)^4 > 1 + 295/1728
+  [PASS] d=6 z>=16 surplus threshold: 3*(545/634)^5 > 1 + 35/128
+ALL C99 EXACT CERTIFICATES PASSED
+
+=== C99 Paired Sabotage Controls ===
+  [PASS] Positive control (unsabotaged C99 certifier): accepted
+  [PASS] Sabotage mutant M1 (c=0.95 in d=6 [7,16]): rejected as expected
+  [PASS] Sabotage mutant M2 (overclaimed ratio 1.05000 in d=6 [7,16]): rejected as expected
+ALL C99 SABOTAGE CONTROLS PASSED
+
+C99 Compiler Hygiene:
+  GCC: gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+  Clang: Clang not installed on this host (see results/c99_dual_compiler.txt for remote Clang run)
+  FMA=0 (objdump -d FMA lines: O0=0 O1=0 O2=0 O3=0 san=0)
+  -O0 == -O2 (SHA-256: e7898163cae67a0803bf87ca272f043c6f0542c5046fca5dd080f094efeb01fc)
+  -O0 == -O1 == -O2 == -O3 == GCC-O1-ASan+UBSan byte-identical (sabotage SHA-256: 28d1a0689db45849ea72aa913bf06c29e2c3ccd8ea799cf1e6228b1bf83c9b45)
+  libm=none (compiled without -lm)

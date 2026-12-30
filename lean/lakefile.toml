@@ -1,0 +1,5 @@
+name = "SphericalWedgesAllD"
+defaultTargets = ["SphericalWedgesAllD"]
+
+[[lean_lib]]
+name = "SphericalWedgesAllD"

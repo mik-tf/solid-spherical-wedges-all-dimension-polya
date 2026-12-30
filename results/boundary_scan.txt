@@ -1,0 +1,6 @@
+=== 3. Finite-Grid Bessel Sign-Change Boundary Spectral Probe (MT-425, 25-digit heuristic; testing Theorem 1 Dirichlet and Theorem 2 Neumann hypothesis boundaries across domain regimes; no validated zero enclosures) ===
+  [PASS] d=3: 7 angles (1e-4 .. 2*pi slit ball), z<=18 (Lambda<=324, seams z=7,16): max(N_D/W)=0.794452 <= 1, min(N_N,</W)=1.233459 >= 1 (slit ball z=18: N_D=321, N_N,<=526)
+  [PASS] d=4: 7 angles (1e-4 .. 2*pi slit ball), z<=18 (Lambda<=324, seams z=7,16): max(N_D/W)=0.711026 <= 1, min(N_N,</W)=1.366337 >= 1 (slit ball z=18: N_D=1126, N_N,<=2291)
+  [PASS] d=5: 7 angles (1e-4 .. 2*pi slit ball), z<=18 (Lambda<=324, seams z=7,16): max(N_D/W)=0.623360 <= 1, min(N_N,</W)=1.506201 >= 1 (slit ball z=18: N_D=3187, N_N,<=8085)
+  [PASS] d=6: 7 angles (1e-4 .. 2*pi slit ball), z<=18 (Lambda<=324, seams z=7,16): max(N_D/W)=0.532968 <= 1, min(N_N,</W)=1.653317 >= 1 (slit ball z=18: N_D=7454, N_N,<=25033)
+ALL 5507 SIGN-CHANGE PROBES PASSED (ZERO OBSERVED VIOLATIONS)

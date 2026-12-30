@@ -1,0 +1,14 @@
+=== 1. Exact Rational Verification (fractions.Fraction) ===
+  [PASS] All-d Dirichlet & sharp Neumann product bounds verified across 980 exact grid evaluations (945 distinct (d, a, y) triples, d=3..7; recursion verified d<=6, y<=4)
+  [PASS] d=4 z<=7: L_ub=41/10, T(L_ub)=50.0200 > 49, endpoint ratio >= 1.087564 > 1
+  [PASS] d=5 z<=7: L_ub=39/10, T(L_ub)=49.9200 > 49, endpoint ratio >= 1.242704 > 1
+  [PASS] d=6 z<=7: L_ub=37/10, T(L_ub)=49.5800 > 49, endpoint ratio >= 1.611208 > 1
+  [PASS] d=3 [7, 16] 90-interval exact check: min ratio >= 1.122521 (strictly > 1.12252)
+  [PASS] d=4 [7, 16] 90-interval exact check: min ratio >= 1.178591 (strictly > 1.17859)
+  [PASS] d=5 [7, 16] 90-interval exact check: min ratio >= 1.183424 (strictly > 1.18342)
+  [PASS] d=6 [7, 16] 90-interval exact check: min ratio >= 1.034267 (strictly > 1.03426)
+  [PASS] d=4 z>=16: exact Phi_4(16) lb = 0.10148742 > 0
+  [PASS] d=5 z>=16: exact Phi_5(16) lb = 0.05842743 > 0
+  [PASS] d=6 z>=16: exact Phi_6(16) lb = 0.01684253 > 0
+  [INFO] d=7 z=16 relaxed single-point surrogate Phi_7(16) = -0.026428 < 0 (requires larger breakpoints such as (9, 20))
+ALL EXACT RATIONAL CHECKS PASSED

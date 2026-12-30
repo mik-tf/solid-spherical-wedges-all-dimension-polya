@@ -1,0 +1,32 @@
+{
+  "title": "All-Dimension Pólya Inequalities for Solid Spherical Wedges: Dirichlet for Every Dimension and Aperture-Uniform Neumann in Dimensions Three to Six",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/solid-spherical-wedges-all-dimension-polya",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>On the Euclidean unit ball B^d in dimension d >= 3, let W_{d,alpha} be the solid spherical wedge of opening angle alpha in (0, 2*pi] (including the slit ball W_{d,2*pi} with independent half-hyperplane faces). We prove purely analytically that the Dirichlet Polya inequality N_D(W_{d,alpha}; Lambda) <= W_d(sqrt(Lambda)) holds for every dimension d >= 3, every alpha in (0, 2*pi], and every Lambda > 0, and that the strict-count Neumann Polya inequality N_{N,<}(W_{d,alpha}; Lambda) >= W_d(sqrt(Lambda)) holds uniformly across all apertures alpha in (0, 2*pi] and all Lambda > 0 in dimensions d = 3, 4, 5, 6 (purely analytically at small and large frequencies, and with a finite 90-subinterval exact rational and zero-libm C99 certificate on [7, 16]). The proof combines form-domain separation and iterated Gegenbauer reduction with midpoint-convexity recursion for Dirichlet angular counts, Robin boundary lifting, a sharp rising-product angular lower bound with exact constant C_p = p(p^2-1)/24, radial power trials on (0, 7], an exact five-level rational check on [7, 16], and a convex trapezoid surplus bound on [16, infinity). Key algebraic cores and conditional regime bounds are formalized over Q in a standalone zero-sorry Lean 4.36.0 library, complemented by a zero-libm strict C99 256-bit integer certifier and a finite-grid 5,507-probe Bessel spectral scan.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Polya conjecture",
+    "spherical wedge",
+    "higher dimensions",
+    "Dirichlet Laplacian",
+    "Neumann Laplacian",
+    "Robin comparison",
+    "Lean 4"
+  ],
+  "language": "eng"
+}
