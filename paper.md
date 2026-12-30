@@ -34,7 +34,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 35P15 (primary); 35P20, 58J50, 35J05 (secondary).
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-30. DOI: [10.5281/zenodo.25774944](https://doi.org/10.5281/zenodo.25774944). Preprint. CC BY 4.0.*
 
 # Introduction {#sec.intro}
 
@@ -389,7 +389,7 @@ For Neumann Pólya, terminating Theorem \ref{thm.neumann} at $d = 6$ reflects ou
 
 # Code and data {#sec.code-data .unnumbered}
 
-The code and data are archived at https://github.com/mik-tf/solid-spherical-wedges-all-dimension-polya; the archived DOI is added in version 1.0.1.
+The code and data are archived at https://github.com/mik-tf/solid-spherical-wedges-all-dimension-polya (DOI: 10.5281/zenodo.25774944).
 
 Verification scripts (exact C99 certifier \texttt{code/\allowbreak verify\_\allowbreak wedges\_\allowbreak all\_d.c}, build driver \texttt{code/\allowbreak run\_c99.sh}, Python verifier \texttt{code/\allowbreak verify\_\allowbreak wedges\_\allowbreak all\_d.py}, and runner \texttt{code/\allowbreak run\_all.py}), figure generator (\texttt{figures/\allowbreak make\_\allowbreak figures.py}), standalone Lean 4.36.0 project (\texttt{lean/}), archived logs (\texttt{results/}), manifest (\texttt{results/\allowbreak SHA256SUMS}), and the plain-language companion (\texttt{intro/\allowbreak intro.md}) accompany this manuscript; see also the companion three-dimensional study [Per26d]. Running \texttt{OMP\_NUM\_THREADS=1} \texttt{python3} \texttt{code/\allowbreak run\_all.py} reproduces all C99, exact rational, 50-digit \texttt{mpmath}, spectral-probe, and sabotage certificates, and running \texttt{lake build}, \texttt{lake env lean AxiomsCheck.lean}, and \texttt{lake env leanchecker SphericalWedgesAllD} inside \texttt{lean/} reproduces the Lean 4 audit.
 

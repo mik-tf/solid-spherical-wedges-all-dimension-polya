@@ -1,8 +1,10 @@
 # All-Dimension Pólya Inequalities for Solid Spherical Wedges: Dirichlet for Every Dimension and Aperture-Uniform Neumann in Dimensions Three to Six
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25774944.svg)](https://doi.org/10.5281/zenodo.25774944)
+
 Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-30. DOI: [10.5281/zenodo.25774944](https://doi.org/10.5281/zenodo.25774944). Preprint. CC BY 4.0.*
 
 Purely analytical proof of the all-frequency Dirichlet Pólya inequality across every space dimension $d \ge 3$ and every continuous opening angle $\alpha \in (0, 2\pi]$, together with the aperture-uniform strict Neumann Pólya inequality in dimensions $d \in \{3, 4, 5, 6\}$, on solid spherical wedges $W_{d,\alpha} \subset B^d$.
 
